@@ -759,6 +759,26 @@
         "TLT",
         "VT"
       ]
+    },
+    {
+      "file": "2026-12-08.parquet",
+      "id": "2026-12-08",
+      "max_date": "2026-12-07",
+      "min_date": "2008-01-02",
+      "notes": [],
+      "rows_new": 7,
+      "rows_pulled": 33219,
+      "rows_revised": 5,
+      "sha256": "b5acfe3669b0364247b4075e2fef80884ba8aa43a96d92615bf39f9e552fd2ba",
+      "symbols": [
+        "BIL",
+        "EEM",
+        "EFA",
+        "GLD",
+        "SPY",
+        "TLT",
+        "VT"
+      ]
     }
   ],
   "source": "us_etfs"
