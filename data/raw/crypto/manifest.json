@@ -629,6 +629,21 @@
         "BTC/USD",
         "ETH/USD"
       ]
+    },
+    {
+      "file": "2026-12-12.parquet",
+      "id": "2026-12-12",
+      "max_date": "2026-12-11",
+      "min_date": "2026-11-30",
+      "notes": [],
+      "rows_new": 2,
+      "rows_pulled": 24,
+      "rows_revised": 18,
+      "sha256": "b6b8d9a8e73080701a5c55e4d588e558bc72a7883020be983f390c3ffc241410",
+      "symbols": [
+        "BTC/USD",
+        "ETH/USD"
+      ]
     }
   ],
   "source": "crypto"
