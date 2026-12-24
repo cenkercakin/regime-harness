@@ -794,6 +794,21 @@
         "XU030.IS",
         "XU100.IS"
       ]
+    },
+    {
+      "file": "2026-12-24.parquet",
+      "id": "2026-12-24",
+      "max_date": "2026-12-23",
+      "min_date": "2010-01-04",
+      "notes": [],
+      "rows_new": 4,
+      "rows_pulled": 8500,
+      "rows_revised": 0,
+      "sha256": "160a348a155481020c44154f907e9f5b4168a00630e5cd3fd6acfc00741c9ae0",
+      "symbols": [
+        "XU030.IS",
+        "XU100.IS"
+      ]
     }
   ],
   "source": "bist_index"
