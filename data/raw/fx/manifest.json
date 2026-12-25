@@ -769,6 +769,20 @@
       "symbols": [
         "USDTRY=X"
       ]
+    },
+    {
+      "file": "2026-12-25.parquet",
+      "id": "2026-12-25",
+      "max_date": "2026-12-24",
+      "min_date": "2008-01-01",
+      "notes": [],
+      "rows_new": 1,
+      "rows_pulled": 4938,
+      "rows_revised": 0,
+      "sha256": "95984543c9fc24adbf14a9d3a8b2c2e3fd3c4fbf5a53f672a12d6f2b187a5b88",
+      "symbols": [
+        "USDTRY=X"
+      ]
     }
   ],
   "source": "fx"
